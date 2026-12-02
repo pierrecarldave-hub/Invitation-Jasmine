@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8efeb">
+  <meta name="description" content="Une invitation spéciale préparée avec amour pour Jasmine Délice.">
+  <title>Une invitation pour Jasmine ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="screen welcome active" id="welcome" aria-labelledby="welcomeTitle">
+      <div class="top-label">A LITTLE SURPRISE FOR YOU</div>
+      <div class="envelope-container">
+        <div class="envelope" id="envelope" aria-hidden="true">
+          <div class="envelope-back"></div>
+          <div class="letter">
+            <span class="letter-heart">♥</span>
+            <p>Pour toi,</p>
+            <h2>Jasmine</h2>
+            <span>Avec tout mon amour</span>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">♥</div>
+        </div>
+      </div>
+      <h1 class="welcome-title" id="welcomeTitle">Une surprise<br><em>t'attend...</em></h1>
+      <p class="welcome-text">J'ai préparé quelque chose de spécial pour toi.</p>
+      <button class="primary-btn" id="openBtn">Ouvrir mon invitation <span>♡</span></button>
+      <p class="footer-note">Made with love · Just for you</p>
+    </section>
+
+    <section class="screen invitation" id="invitation" aria-labelledby="recipientName">
+      <div class="invitation-card">
+        <div class="ornament" aria-hidden="true">✧ ─── ♥ ─── ✧</div>
+        <p class="eyebrow">YOU ARE CORDIALLY INVITED</p>
+        <h1 class="recipient" id="recipientName">Jasmine <em>Délice</em></h1>
+        <div class="thin-line"></div>
+        <p class="invitation-subtitle">Une journée rien que pour toi...</p>
+        <div class="rose" aria-hidden="true">🌹</div>
+        <p class="love-message">
+          Parce que certaines personnes méritent qu'on leur consacre
+          des moments exceptionnels, j'aimerais t'inviter à partager
+          une belle soirée avec moi.
+        </p>
+        <div class="event-details">
+          <div class="detail">
+            <span class="detail-label">DATE</span>
+            <strong>Samedi</strong>
+            <span>12 décembre 2026</span>
+          </div>
+          <div class="vertical-line" aria-hidden="true"></div>
+          <div class="detail">
+            <span class="detail-label">HEURE</span>
+            <strong>17 h 00</strong>
+            <span>Une soirée ensemble</span>
+          </div>
+        </div>
+        <div class="location">
+          <span class="detail-label">NOTRE DESTINATION</span>
+          <h2>Foodcourt Haïti</h2>
+          <p>Un rendez-vous, des sourires et de beaux souvenirs.</p>
+        </div>
+        <div class="thin-line"></div>
+        <p class="closing-message">J'ai hâte de te retrouver et de partager ce moment avec toi.</p>
+        <p class="signature">Ton amoureux ❤️<br><strong>Pierre Carl Dave</strong></p>
+        <button class="primary-btn accept-btn" id="acceptBtn">J'accepte avec plaisir ❤️</button>
+        <p class="footer-note">A special invitation made just for you.</p>
+      </div>
+    </section>
+
+    <section class="screen celebration" id="celebration" aria-labelledby="celebrationTitle">
+      <div class="celebration-content">
+        <div class="big-heart" aria-hidden="true">♥</div>
+        <p class="eyebrow">IT'S A DATE!</p>
+        <h1 id="celebrationTitle">J'ai hâte de<br>te retrouver,<br><em>mon amour.</em></h1>
+        <p>Alors, rendez-vous le 12 décembre à 17 h 00.</p>
+        <div class="final-rose" aria-hidden="true">🌹</div>
+        <p class="signature">Avec tout mon amour,<br><strong>Pierre Carl Dave ❤️</strong></p>
+
+        <div class="secret-area">
+          <div class="secret-divider"><span>♡</span></div>
+          <p class="secret-teaser">Mais avant, j'ai encore quelque chose à te dire...</p>
+          <button class="primary-btn secret-btn" id="secretBtn" aria-expanded="false" aria-controls="secretMessage">Découvrir mon message secret 💌</button>
+          <article class="secret-message" id="secretMessage" hidden>
+            <p class="secret-heading">À toi, mon amour</p>
+            <p>Ma chère et tendre Jasmine,</p>
+            <p>Je veux que tu saches à quel point ta présence compte dans ma vie. Tu es une personne précieuse, et chaque moment partagé avec toi devient un souvenir que je garde avec tendresse.</p>
+            <p>Je ne prétends pas que tout sera toujours parfait, mais je veux continuer à avancer à tes côtés, apprendre à mieux t'aimer et te rappeler, par mes gestes autant que par mes mots, combien tu es importante pour moi.</p>
+            <p>Pour cette occasion, je ne souhaite pas simplement t'offrir une sortie. Je veux t'offrir un moment où tu te sentiras appréciée, célébrée et aimée. J'espère voir ton sourire, entendre ton rire et créer avec toi un souvenir de plus parmi tous ceux que nous construirons.</p>
+            <p>Merci d'être toi, Jasmine. Que Dieu veille sur toi, sur tes rêves et sur tout ce qui fait la beauté de ton cœur.</p>
+            <p class="secret-signature">Je t'aime tendrement.<br><strong>Ton amoureux, Pierre Carl Dave ❤️</strong></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="floating-hearts" id="hearts" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
